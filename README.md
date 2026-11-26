@@ -57,20 +57,17 @@ Configured UFW rules to control SSH, HTTP, and monitoring-related access.
 
 ## Project Screenshots
 
-### Zabbix Dashboard
-![Dashboard](screenshots/01-dashboard.png)
+### 1. Zabbix Dashboard
+![Zabbix Dashboard](dashboard.png)
 
-### Monitored Hosts
-![Hosts List](screenshots/02-hosts-list.png)
+### 2. Monitored Hosts
+![Monitored Hosts](hosts-list.png)
 
+### 3. Problems and Alerts
+![Problems and Alerts](problems.png)
 
-### Problems and Alerts
-![Problems](screenshots/04-problems.png)
-
-### CPU Monitoring Graphs
-![CPU Graphs](screenshots/05-cpu-graphs.png)
-
-
+### 4. CPU Monitoring Graphs
+![CPU Monitoring Graphs](cpu-graphs.png)
 
 ## Author
 
