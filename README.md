@@ -55,6 +55,23 @@ Configured UFW rules to control SSH, HTTP, and monitoring-related access.
 - Service Monitoring
 - Firewall Administration
 
+## Project Screenshots
+
+### Zabbix Dashboard
+![Dashboard](screenshots/01-dashboard.png)
+
+### Monitored Hosts
+![Hosts List](screenshots/02-hosts-list.png)
+
+
+### Problems and Alerts
+![Problems](screenshots/04-problems.png)
+
+### CPU Monitoring Graphs
+![CPU Graphs](screenshots/05-cpu-graphs.png)
+
+
+
 ## Author
 
 **Mohamed Sahli**
